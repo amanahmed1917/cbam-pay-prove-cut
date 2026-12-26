@@ -1,0 +1,13 @@
+serial,plant,sells,hot_rolled_flat_cn7208,use_in_tool,evidence,evidence_file
+1,AM/NS Hazira,"Hot-rolled coil, plates, cold-rolled, coated, pipes",yes,yes,"Company sustainability report 2025-26, product list and Hazira page",data/raw/ref_amns_sr_2025_26.pdf
+2,RINL Visakhapatnam,"Billets, wire rods, rebars, rounds, squares, channels, angles",no,"yes, semi-finished steel, bars and wire rod","Ministry of Steel profile of RINL, 2024",data/raw/plants/rinl_steelgov.pdf
+3,SAIL Rourkela,"Hot-rolled coil and plates, plate mill plates, pipes",yes,yes,"SAIL profile on the Ministry of Steel site, August 2024; SAIL BRSR 2025",data/raw/plants/sail_products_steelgov.pdf
+4,SAIL Bokaro,"Hot-rolled coil, sheets and plates, cold-rolled, galvanised",yes,yes,"SAIL profile on the Ministry of Steel site, August 2024; SAIL BRSR 2025",data/raw/plants/sail_products_steelgov.pdf
+5,SAIL Bhilai,"Rails, plate mill plates, rebars, wire rods, structurals, blooms",plates only,yes with a note,"SAIL profile on the Ministry of Steel site, August 2024",data/raw/plants/sail_products_steelgov.pdf
+6,Tata Steel Jamshedpur,"Flat products from the hot strip mill and thin slab caster, plus bar and wire rod",yes,yes,"Tata Steel integrated report 2025-26, manufactured capital",data/raw/plants/tata_manufactured_2025_26.html
+7,SAIL Durgapur,"Wheels and axles, rebars, structurals, billets, blooms",no,"yes, semi-finished steel, bars and wire rod","SAIL profile on the Ministry of Steel site, August 2024",data/raw/plants/sail_products_steelgov.pdf
+8,JSW Vijayanagar,"Hot-rolled, cold-rolled, galvanised, colour coated, wire rods, rebars",yes,yes,"JSW Steel annual report 2024-25, operations and presence",data/raw/plants/jsw_operations_2024_25.html
+10,SAIL IISCO Burnpur,"Wire rods, rebars, structurals, billets, blooms",no,"yes, semi-finished steel, bars and wire rod","SAIL profile on the Ministry of Steel site, August 2024",data/raw/plants/sail_products_steelgov.pdf
+11,JSW Dolvi,"Hot-rolled coil and rebars: 8.5 Mt flat, 1.5 Mt long capacity",yes,yes,JSW Steel annual report 2024-25; Sandbag 2026 for the direct reduced iron,data/raw/plants/jsw_mda_2024_25.pdf
+12,JSW Sambalpur (was Bhushan Power and Steel),"Hot-rolled, cold-rolled, galvanised, colour coated, rebars, slabs, billets, pipes",yes,yes,"JSW Steel annual report 2024-25, operations and presence",data/raw/plants/jsw_operations_2024_25.html
+16,Tata Steel Kalinganagar,"Hot-rolled coil, coated products",yes,yes,"Tata Steel integrated report 2025-26, manufactured capital",data/raw/plants/tata_manufactured_2025_26.html
