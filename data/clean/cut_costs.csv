@@ -1,0 +1,5 @@
+steel_route,measure,kind,cut_share_of_emissions,cost,cost_unit,counts_for_eu_charge,source
+blast furnace,Energy efficiency,pays for itself,0.07,-5,percent change in production cost,the part in direct emissions,"CEEW 2023, page 5 (national average, 2021-22)"
+coal direct reduced iron with arc furnace,Energy efficiency,pays for itself,0.06,-3,percent change in production cost,the part in direct emissions,"CEEW 2023, page 6 (national average, 2021-22)"
+gas direct reduced iron with arc furnace,Energy efficiency,pays for itself,,-1.6,percent change in production cost,the part in direct emissions,"CEEW 2023, page 6. Page text on the cost curve says 1.2. The size of the cut is not given"
+blast furnace,Carbon capture and storage,costs money,0.59,64,USD per tonne of CO2,yes if the capture is verified and stored,"Ministry of Steel 2024, Table ES3, base case. Best case 26"

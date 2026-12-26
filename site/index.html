@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay, prove or cut? Europe's carbon charge on Indian steel</title>
+<meta name="description" content="Europe now charges for the carbon in imported steel. See whether an Indian mill should pay the EU's default, prove its real emissions, or cut them. Try your own figures.">
+<meta property="og:title" content="Pay, prove or cut?">
+<meta property="og:description" content="What an Indian steel mill should do about Europe's carbon charge, with a tool, a story, a report and the data.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amanahmed1917.github.io/cbam-pay-prove-cut/">
+<meta property="og:image" content="https://amanahmed1917.github.io/cbam-pay-prove-cut/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<div class="page">
+<header class="top">
+  <a class="site" href="#home">Pay, prove or cut</a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Site"><button type="button" data-go="tool">Tool</button><button type="button" data-go="story">Story</button><a href="data.html">Data</a><a href="report.pdf">Report</a></nav>
+</header>
+<div id="mini"><b id="mini-title" tabindex="-1"></b><span id="mini-line" aria-live="polite"></span></div>
+<main id="home-page" hidden>
+  <h1 class="big-title" id="home-title" tabindex="-1">Pay, prove or cut?</h1>
+  <p class="lead">Prove first if you sell enough steel to Europe. Cut next.</p>
+  <p class="sub">Europe now charges for the carbon in imported steel. The EU buyer pays it, but the mill's choice sets the amount.</p>
+  <div class="buttons"><button type="button" class="solid" data-to="tool" data-own="1">Try your own figures</button><button type="button" class="wide" data-to="pay">Follow the story</button></div>
+  <div class="home">
+    <div><p class="ct">The charge on a tonne of hot-rolled steel, EUR</p><div id="home-chart"></div></div>
+    <div class="ways">
+      <button type="button" data-to="pay" class="way-pay"><b>Pay</b><span>What it costs to do nothing</span></button>
+      <button type="button" data-to="prove" class="way-prove"><b>Prove</b><span>What changes once a verifier has checked your emissions</span></button>
+      <button type="button" data-to="cut" class="way-cut"><b>Cut</b><span>When a cut is worth making</span></button>
+      <button type="button" data-to="act-quota" class="way-act"><b>Act</b><span>What to check, and by when</span></button>
+    </div>
+  </div>
+  <p class="due"><b id="home-date"></b> <span>The first yearly declaration, for steel imported in 2026, is due by this date.</span></p>
+  <p class="note" id="home-source"></p>
+</main>
+<div id="tool-page">
+<section class="quota" aria-labelledby="quota-h"><div><b id="quota-h">First, check the quota</b><p class="note">Ask your buyer what is left</p></div><button type="button" id="quota-toggle" aria-expanded="false" aria-controls="quota" aria-label="Quota details"><span class="link" id="quota-word">Open</span></button><p id="quota"></p></section>
+<main class="main">
+<form class="left" id="form" autocomplete="off" novalidate>
+  <h2>Your steel</h2>
+  <div class="field" id="plant-field"><label for="plant">Plant, or type your own figure</label><span class="pick"><select id="plant"></select></span></div>
+  <div class="field" id="figure-field" hidden><div class="over"><label for="figure">Your own figure, tonnes of CO2 per tonne</label><button type="button" class="link" id="to-plants">Pick a plant</button></div>
+    <input id="figure" inputmode="decimal" aria-describedby="figure-note"><p class="note one" id="figure-note"></p></div>
+  <div class="field"><label for="product">Product</label><span class="pick"><select id="product"></select></span></div>
+  <div class="two">
+    <div class="field"><label for="period">Imported in</label><span class="pick"><select id="period"></select></span></div>
+    <div class="field"><label for="route">How it is made</label><span class="pick"><select id="route"></select></span></div>
+  </div>
+  <div id="mix-field" hidden><div class="three">
+    <div class="field"><label for="mix-b">Blast furnace, %</label><input id="mix-b" inputmode="decimal" aria-describedby="mix-note"></div>
+    <div class="field"><label for="mix-d">Reduced iron, %</label><input id="mix-d" inputmode="decimal" aria-describedby="mix-note"></div>
+    <div class="field"><label for="mix-s">Scrap, %</label><input id="mix-s" inputmode="decimal" aria-describedby="mix-note"></div></div>
+    <p class="note two-lines" id="mix-note"></p></div>
+
+  <h2 class="gap">Change one thing</h2>
+  <p class="legend"><span><i class="v"></i>Prove first</span><span><i class="g"></i>Too close</span><span><i class="p"></i>Stay on default</span></p>
+  <div class="over"><label for="tonnes">Tonnes to Europe, a year</label><span class="typed"><input id="tonnes" inputmode="numeric" aria-describedby="tonnes-note"><span id="tonnes-tag"></span></span></div>
+  <div class="slide"><div class="zones" id="tonnes-zones" aria-hidden="true"></div><input type="range" id="tonnes-slide" min="0" max="1000" aria-label="Tonnes to Europe, a year" aria-describedby="tonnes-note"></div>
+  <p class="note one" id="tonnes-note"></p>
+  <div id="emissions-part">
+    <div class="over"><label for="emissions-slide">Emissions, tonnes of CO2 per tonne</label><b id="emissions-value"></b></div>
+    <div class="slide"><div class="zones" id="emissions-zones" aria-hidden="true"></div><input type="range" id="emissions-slide" min="0" max="600" aria-describedby="emissions-note"><i class="likely" id="likely" aria-hidden="true"></i></div>
+    <p class="note two-lines" id="emissions-note"></p>
+    <button type="button" class="link" id="put-back">Put back India's figure</button>
+  </div>
+
+  <div class="fold"><button type="button" id="settings-toggle" aria-expanded="false" aria-controls="settings"><b>More settings</b><span class="link" id="settings-word">Open</span></button>
+    <p class="note one" id="settings-line"></p>
+    <div id="settings" hidden>
+      <div class="over"><label for="price">Certificate price, EUR</label><span class="typed"><input id="price" inputmode="decimal" aria-describedby="price-note"></span></div>
+      <div class="slide plain"><input type="range" id="price-slide" min="1" max="200" aria-label="Certificate price"></div><p class="note one" id="price-note"></p>
+      <div class="over"><label for="fee">Verifier's fee a year, EUR</label><span class="typed"><input id="fee" inputmode="numeric" aria-describedby="fee-note"></span></div>
+      <div class="slide plain"><input type="range" id="fee-slide" min="0" max="500000" step="5000" aria-label="Verifier's fee a year"></div><p class="note two-lines" id="fee-note"></p>
+      <div class="over"><label for="kept">Share of the saving you keep, %</label><span class="typed"><input id="kept" inputmode="decimal" aria-describedby="kept-note"></span></div>
+      <div class="slide plain"><input type="range" id="kept-slide" min="1" max="100" aria-label="Share of the saving you keep"></div><p class="note two-lines" id="kept-note"></p>
+    </div></div>
+
+  <button type="button" class="wide" id="add-cut">Add a cut you are considering</button>
+  <div id="cut-part" hidden>
+    <div class="over"><h2>Your cut</h2><button type="button" class="link" id="remove-cut">Remove</button></div>
+    <div class="field"><label for="cut-amount">Takes off, tonnes of CO2 per tonne</label><input id="cut-amount" inputmode="decimal" aria-describedby="cut-note"></div>
+    <div class="two">
+      <div class="field"><label for="cut-cost">EUR per tonne of CO2</label><input id="cut-cost" inputmode="decimal" aria-describedby="cut-note"></div>
+      <div class="field"><label for="output" id="output-label">Plant makes, tonnes</label><input id="output" inputmode="numeric" aria-describedby="cut-note"></div>
+    </div>
+    <p class="note one" id="cut-note"></p>
+    <div class="field"><label for="cut-route">Does it change the steel route?</label><span class="pick"><select id="cut-route"></select></span></div>
+    <p class="strong" id="cut-verdict"></p>
+  </div>
+  <p class="note last">Nothing you type leaves this page. This is an estimate, not a filing.</p>
+</form>
+
+<div class="right" id="right">
+  <div class="title"><div class="say" aria-live="polite"><h1 id="decision" tabindex="-1"></h1><span id="when"></span></div><button type="button" id="copy">Copy summary</button></div>
+  <p class="lead" id="lead" aria-live="polite"></p>
+  <p class="note" id="who"></p>
+  <p class="sub" id="sub"></p>
+  <div id="answer">
+    <div class="colhead" aria-hidden="true"><span></span><span>EUR for each tonne</span><span>EUR a year</span></div>
+    <div id="bars"></div>
+    <p class="note foot" id="foot"></p>
+    <div class="tabs" role="tablist" aria-label="Look closer">
+      <button type="button" role="tab" id="tab-charge" data-view="charge" aria-controls="view">What is in the charge?</button>
+      <button type="button" role="tab" id="tab-years" data-view="years" aria-controls="view">How does it grow to 2034?</button>
+      <button type="button" role="tab" id="tab-map" data-view="map" aria-controls="view">Where does the answer flip?</button>
+      <button type="button" role="tab" id="tab-cut" data-view="cut" aria-controls="view">Does the cut pay?</button>
+    </div>
+    <div id="view" role="tabpanel"></div>
+  </div>
+  <div id="no-data" hidden></div>
+</div>
+</main>
+<div class="switch"><button type="button" id="switch">Change your figures</button></div>
+</div>
+
+<main id="story-page" hidden>
+  <div class="steps" id="steps"><div><button type="button" data-step="Pay" data-to="pay">Pay</button><button type="button" data-step="Prove" data-to="prove">Prove</button><button type="button" data-step="Cut" data-to="cut">Cut</button><button type="button" data-step="Act" data-to="act-quota">Act</button><button type="button" data-step="Method" data-to="method">Method</button></div><span class="note" id="story-count"></span></div>
+  <h1 class="big-title" id="story-title" tabindex="-1"></h1>
+  <div id="plain-screen" class="screen">
+    <div><p class="ct" id="s-head"></p><div id="s-chart"></div></div>
+    <div class="screen-side"><div class="words" id="s-words" aria-live="polite"></div><div class="control" id="s-control"></div></div>
+  </div>
+  <div id="full-screen" hidden></div>
+  <div id="cut-screen" hidden>
+  <div class="mill"><p><b>This screen uses</b> <span id="mill"></span></p><button type="button" class="link" id="change-mill">Change</button></div>
+  <div class="story">
+    <div class="story-chart"><p class="ct">EUR for each tonne of steel <span class="note" id="story-key"></span></p>
+      <div class="plot" id="story-plot"><div class="draw"></div><button type="button" class="knob dot" id="story-knob" role="slider" aria-label="Your mill on the line: move it left to cut"></button></div><p class="note" id="story-more"></p></div>
+    <div class="story-side">
+      <div class="over"><label for="story-slide">Your cut, tonnes of CO2 per tonne</label><b id="story-cut"></b></div>
+      <div class="slide plain"><i class="fill" id="story-fill"></i><input type="range" id="story-slide" min="0" max="50" aria-describedby="story-help"></div>
+      <p class="note" id="story-help">Or drag your mill along the line</p>
+      <div class="two" id="story-set">
+        <div class="field"><label for="story-route">How it is made</label><span class="pick"><select id="story-route"></select></span></div>
+        <div class="field"><label for="story-period">Imported in</label><span class="pick"><select id="story-period"></select></span></div>
+      </div>
+      <div class="facts" aria-live="polite">
+        <div class="now-pay"><span>On the default</span><b id="fact-pay"></b><div class="mini-bar" id="bar-pay" aria-hidden="true"></div><p class="note">The cut is lost</p></div>
+        <div class="now-prove"><span>Once proved</span><b id="fact-prove"></b><div class="mini-bar" id="bar-prove" aria-hidden="true"></div><p class="note" id="fact-off"></p></div>
+      </div>
+      <p class="own-costs">The cut may still lower your own costs. It doesn't lower this charge until you prove.</p>
+    </div>
+  </div>
+  <p class="note" id="story-end"></p>
+  </div>
+  <p class="note" id="story-source"></p>
+  <div class="story-nav"><button type="button" class="wide" id="story-back"></button><button type="button" class="wide" id="story-next"></button></div>
+</main>
+</div>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

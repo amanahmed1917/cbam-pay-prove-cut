@@ -1,0 +1,908 @@
+{
+ "price": {
+  "eur": 82.32,
+  "quarter": "Q3 2026"
+ },
+ "quarter_prices": {
+  "2026Q1": 75.36,
+  "2026Q2": 75.28,
+  "2026Q3": 82.32,
+  "2026Q4": null
+ },
+ "first_declaration": "2027-09-30",
+ "ranges": {
+  "listed": [
+   0.88,
+   1.0416666666666667
+  ],
+  "own": [
+   0.95,
+   1.05
+  ]
+ },
+ "start": {
+  "fee": 150000,
+  "tonnes": 10000,
+  "output": 1000000,
+  "plant": "16",
+  "product": "7208",
+  "period": "2026Q3"
+ },
+ "border_price": {
+  "7207": 507.68966140554255,
+  "7208": 558.1089661455788,
+  "7209": 662.5325599604514,
+  "7210": 817.6361657612078,
+  "7213": null,
+  "7214": null
+ },
+ "imports": {
+  "7207": 31649.572999999997,
+  "7208": 943283.9480000001,
+  "7209": 149897.679,
+  "7210": 513244.64300000004,
+  "7213": 1.855,
+  "7214": 931.6659999999998
+ },
+ "quotas": {
+  "7207": null,
+  "7213": [],
+  "7214": [],
+  "7209": [
+   {
+    "name": "cold-rolled sheet",
+    "own": 67494,
+    "shared": 33671
+   }
+  ],
+  "7208": [
+   {
+    "name": "hot-rolled sheet",
+    "own": 149319,
+    "shared": 120921
+   },
+   {
+    "name": "plate",
+    "own": 52710,
+    "shared": 22682
+   }
+  ],
+  "7210": [
+   {
+    "name": "metal-coated, first group",
+    "own": 58296,
+    "shared": 38881
+   },
+   {
+    "name": "metal-coated, second group",
+    "own": 25511,
+    "shared": 19514
+   },
+   {
+    "name": "organic coated",
+    "own": 54334,
+    "shared": 12576
+   },
+   {
+    "name": "tin mill products",
+    "own": 11752,
+    "shared": 11255
+   }
+  ]
+ },
+ "out_of_quota_duty": 0.5,
+ "example": {
+  "sinter_per_pig_iron": 1.4,
+  "pig_iron_per_crude": 0.8,
+  "crude_per_product": 1.0416666666666667
+ },
+ "verifier_tolerance": 0.05,
+ "products": {
+  "7207": {
+   "name": "Semi-finished steel, rolled or cast",
+   "default": 4.27,
+   "default_route": "blast_furnace"
+  },
+  "7208": {
+   "name": "Hot-rolled flat steel",
+   "default": 4.28,
+   "default_route": "blast_furnace"
+  },
+  "7209": {
+   "name": "Cold-rolled flat steel",
+   "default": 4.28,
+   "default_route": "blast_furnace"
+  },
+  "7210": {
+   "name": "Coated flat steel",
+   "default": 4.28,
+   "default_route": "blast_furnace"
+  },
+  "7213": {
+   "name": "Wire rod",
+   "default": 4.27,
+   "default_route": "blast_furnace"
+  },
+  "7214": {
+   "name": "Hot-rolled bars",
+   "default": 4.27,
+   "default_route": "blast_furnace"
+  }
+ },
+ "years": {
+  "2026": {
+   "cbam_factor": 0.975,
+   "correction_factor": 1.0,
+   "mark_up": 0.1,
+   "benchmark_act": "2025/2620",
+   "provisional": [],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  },
+  "2027": {
+   "cbam_factor": 0.95,
+   "correction_factor": 1.0,
+   "mark_up": 0.2,
+   "benchmark_act": "2025/2620",
+   "provisional": [
+    "The EU says updated benchmarks should apply to imports from 1 January 2027. They were not published on 26 December 2026."
+   ],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  },
+  "2028": {
+   "cbam_factor": 0.9,
+   "correction_factor": 1.0,
+   "mark_up": 0.3,
+   "benchmark_act": "2025/2620",
+   "provisional": [
+    "The EU says updated benchmarks should apply to imports from 1 January 2027. They were not published on 26 December 2026.",
+    "The EU must revise its default values and mark-ups by December 2027."
+   ],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  },
+  "2029": {
+   "cbam_factor": 0.775,
+   "correction_factor": 1.0,
+   "mark_up": 0.3,
+   "benchmark_act": "2025/2620",
+   "provisional": [
+    "The EU says updated benchmarks should apply to imports from 1 January 2027. They were not published on 26 December 2026.",
+    "The EU must revise its default values and mark-ups by December 2027."
+   ],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  },
+  "2030": {
+   "cbam_factor": 0.515,
+   "correction_factor": 1.0,
+   "mark_up": 0.3,
+   "benchmark_act": "2025/2620",
+   "provisional": [
+    "The EU says updated benchmarks should apply to imports from 1 January 2027. They were not published on 26 December 2026.",
+    "The EU must revise its default values and mark-ups by December 2027."
+   ],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  },
+  "2031": {
+   "cbam_factor": 0.39,
+   "correction_factor": 1.0,
+   "mark_up": 0.3,
+   "benchmark_act": "2025/2620",
+   "provisional": [
+    "The EU says updated benchmarks should apply to imports from 1 January 2027. They were not published on 26 December 2026.",
+    "The EU must revise its default values and mark-ups by December 2027.",
+    "Benchmarks and the correction factor are set only up to 2030. This uses the 2030 values."
+   ],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  },
+  "2032": {
+   "cbam_factor": 0.265,
+   "correction_factor": 1.0,
+   "mark_up": 0.3,
+   "benchmark_act": "2025/2620",
+   "provisional": [
+    "The EU says updated benchmarks should apply to imports from 1 January 2027. They were not published on 26 December 2026.",
+    "The EU must revise its default values and mark-ups by December 2027.",
+    "Benchmarks and the correction factor are set only up to 2030. This uses the 2030 values."
+   ],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  },
+  "2033": {
+   "cbam_factor": 0.14,
+   "correction_factor": 1.0,
+   "mark_up": 0.3,
+   "benchmark_act": "2025/2620",
+   "provisional": [
+    "The EU says updated benchmarks should apply to imports from 1 January 2027. They were not published on 26 December 2026.",
+    "The EU must revise its default values and mark-ups by December 2027.",
+    "Benchmarks and the correction factor are set only up to 2030. This uses the 2030 values."
+   ],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  },
+  "2034": {
+   "cbam_factor": 0.0,
+   "correction_factor": 1.0,
+   "mark_up": 0.3,
+   "benchmark_act": "2025/2620",
+   "provisional": [
+    "The EU says updated benchmarks should apply to imports from 1 January 2027. They were not published on 26 December 2026.",
+    "The EU must revise its default values and mark-ups by December 2027.",
+    "Benchmarks and the correction factor are set only up to 2030. This uses the 2030 values."
+   ],
+   "sinter": 0.086,
+   "pig_iron": 1.089,
+   "products": {
+    "7207": {
+     "own_step": {
+      "blast_furnace": 0.188,
+      "direct_reduced_iron": 0.065,
+      "scrap": 0.065
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7208": {
+     "own_step": {
+      "blast_furnace": 0.044,
+      "direct_reduced_iron": 0.044,
+      "scrap": 0.044
+     },
+     "full_chain": {
+      "blast_furnace": 1.37,
+      "direct_reduced_iron": 0.481,
+      "scrap": 0.072
+     }
+    },
+    "7209": {
+     "own_step": {
+      "blast_furnace": 0.079,
+      "direct_reduced_iron": 0.079,
+      "scrap": 0.079
+     },
+     "full_chain": {
+      "blast_furnace": 1.458,
+      "direct_reduced_iron": 0.533,
+      "scrap": 0.108
+     }
+    },
+    "7210": {
+     "own_step": {
+      "blast_furnace": 0.112,
+      "direct_reduced_iron": 0.112,
+      "scrap": 0.112
+     },
+     "full_chain": {
+      "blast_furnace": 1.491,
+      "direct_reduced_iron": 0.567,
+      "scrap": 0.141
+     }
+    },
+    "7213": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    },
+    "7214": {
+     "own_step": {
+      "blast_furnace": 0.038,
+      "direct_reduced_iron": 0.038,
+      "scrap": 0.038
+     },
+     "full_chain": {
+      "blast_furnace": 1.364,
+      "direct_reduced_iron": 0.475,
+      "scrap": 0.066
+     }
+    }
+   }
+  }
+ }
+}

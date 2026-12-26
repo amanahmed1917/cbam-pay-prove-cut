@@ -1,0 +1,22 @@
+// Prints the report to PDF, checks every page and counts its words.   quarto run report/print.js   (after report/build.py)
+import {start} from "./chrome.js";
+const chrome = await start(), {targetId} = await chrome.send("Target.createTarget", {url: new URL("_report.html", import.meta.url).href}), {sessionId: page} = await chrome.send("Target.attachToTarget", {targetId, flatten: true});
+await chrome.send("Runtime.enable", {}, page); await chrome.send("Page.enable", {}, page); await chrome.send("Emulation.setDeviceMetricsOverride", {width: 1280, height: 1500, deviceScaleFactor: 1, mobile: false}, page);
+await new Promise(r => setTimeout(r, 300)); await chrome.run(page, "document.fonts.ready.then(() => 1)");
+const faults = await chrome.run(page, `(() => { const out = [], pt = 0.75;
+  for (const p of document.querySelectorAll(".page")) { const box = p.getBoundingClientRect(), all = [...p.querySelectorAll("h1, h2, p, th, td, svg text, footer > span")].filter(e => e.textContent.trim()), at = e => { const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect(); };
+    if (/NaN|undefined/.test(p.innerHTML)) out.push("broken");
+    for (const e of [...p.querySelectorAll("svg text")].filter(e => e.textContent)) { const b = at(e), f = e.ownerSVGElement.getBoundingClientRect(); if (b.right > f.right + 1 || b.left < f.left - 1 || b.bottom > f.bottom + 6 || b.top < f.top - 6) out.push(p.id + " cut off by its picture: " + e.textContent); }
+    const foot = p.querySelector("footer")?.getBoundingClientRect(); if (p.id !== "p1") for (const e of p.querySelectorAll("p, table, svg text")) if (e.textContent && !e.closest("footer, .sources") && e.getBoundingClientRect().bottom > foot.top - 10) out.push(p.id + " too close to the source line: " + (e.textContent || "").slice(0, 40));
+    for (const e of all) { const b = at(e), size = parseFloat(getComputedStyle(e).fontSize) * pt * (e.ownerSVGElement ? e.ownerSVGElement.getScreenCTM().a : 1), allowed = e.closest("footer") ? [11] : p.id === "p1" ? [54, 28, 15] : e.tagName === "H1" ? [28] : [15];
+      if (!allowed.some(a => Math.abs(a - size) < 0.05)) out.push(p.id + " text " + size.toFixed(1) + " pt: " + e.textContent.slice(0, 40)); if (b.right > box.right - 40 || b.left < box.left + 40 || b.bottom > box.bottom - 20 || b.top < box.top + 24) out.push(p.id + " too close to the edge: " + e.textContent.slice(0, 40)); }
+    if (p.querySelectorAll("h1").length !== 1 || p.querySelectorAll("svg, table, .two, aside").length !== 1) out.push(p.id + " needs one title and one main visual");
+    const words = [...p.querySelectorAll("p")].filter(e => !e.matches(".b, .s")); if (!["p1", "p12"].includes(p.id) && words.length > 3) out.push(p.id + " has more than three paragraphs");
+    if (p.querySelector("footer span") && at(p.querySelector("footer span")).height > 11 * 1.4 * 2 / pt + 2) out.push(p.id + " source is longer than two lines");
+    for (const e of p.querySelectorAll("*")) { const f = getComputedStyle(e); if (!f.fontFamily.includes("IBM Plex Sans") || !["400", "600"].includes(f.fontWeight) || f.letterSpacing !== "normal" && !e.closest("h1")) out.push(p.id + " font or spacing: " + e.tagName); }
+    all.forEach((e, i) => all.slice(i + 1).forEach(f => { const a = at(e), b = at(f); if (Math.min(a.right, b.right) - Math.max(a.left, b.left) > 2 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 5) out.push(p.id + " overlap: " + e.textContent.slice(0, 30) + " / " + f.textContent.slice(0, 30)); })); }
+  return out; })()`);
+const {data} = await chrome.send("Page.printToPDF", {preferCSSPageSize: true, printBackground: true}, page);
+await Deno.writeFile(new URL("pay-prove-or-cut.pdf", import.meta.url), Uint8Array.from(atob(data), c => c.charCodeAt(0)));
+const words = await chrome.run(page, `[...document.querySelectorAll(".page")].map(p => { const count = e => (e.innerHTML.replace(/<[^>]*>/g, " ").match(/[^\\s]*[A-Za-z0-9][^\\s]*/g) ?? []).length; return {page: +p.id.slice(1), title: p.querySelector("h1").innerText, all: count(p), text: [...p.querySelectorAll("p, h2, td, th")].filter(e => !e.closest("footer, .sources")).reduce((a, e) => a + count(e), 0)}; })`);
+for (const w of words) console.log(`page ${w.page}: ${w.all} words, ${w.text} of them in the text | ${w.title}`); console.log("report faults:", faults.length, "page errors:", chrome.errors.length); [...faults, ...chrome.errors].forEach(f => console.log("  " + f)); await chrome.stop(); if (faults.length) Deno.exit(1);

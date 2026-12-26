@@ -1,0 +1,7 @@
+# Only for `quarto publish gh-pages --no-render`, which sends the finished _site folder to GitHub Pages.
+# scripts/rebuild.sh makes the site. The render rule leaves Quarto nothing to build, so no other file can become a web page.
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "!**"

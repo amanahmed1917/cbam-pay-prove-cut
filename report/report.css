@@ -1,0 +1,40 @@
+/* One grid for every page: header, title, chart at the left, words at the right, source. Three text sizes: 28, 15 and 11 pt. The cover title is 54 pt */
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; src: url(/*FONT400*/) format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 600; src: url(/*FONT600*/) format("woff2"); }
+@page { size: 960pt 540pt; margin: 0; }
+:root { --page: #fbfaf8; --panel: #f3efed; --track: #ece6e3; --ink: #33292f; --soft: #655860; --line: #e2dbd8; --edge: #8f8088; --grey: #d3cac7; --grey-2: #aaa3a0;
+  --pay: #76506f; --pay-2: #dccfd9; --prove: #bd8a1e; --prove-2: #ead39c; --cut: #6b8c74; }
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font: 400 15pt/1.42 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #ddd; }
+.page { width: 960pt; height: 540pt; background: var(--page); position: relative; overflow: hidden; break-after: page; margin: 0 auto; }
+.page:last-of-type { break-after: auto; }
+@media screen { .page + .page { margin-top: 24pt; } }
+b, .b { font-weight: 600; } .s { color: var(--soft); fill: var(--soft); } .keep { white-space: nowrap; }
+svg { display: block; } svg text { font: 400 15px "IBM Plex Sans"; fill: var(--ink); } svg .b { font-weight: 600; } svg .s { fill: var(--soft); } svg .w { fill: #fff; }
+
+.steps { position: absolute; left: 56pt; right: 56pt; top: 26pt; display: flex; gap: 22pt; font-size: 11pt; line-height: 16pt; color: var(--soft); }
+.steps span:first-child { margin-right: auto; }
+.steps .on { color: var(--ink); font-weight: 600; box-shadow: 0 2.5pt var(--now); }
+h1 { position: absolute; left: 56pt; top: 64pt; width: 848pt; font-size: 28pt; line-height: 34pt; font-weight: 600; letter-spacing: -.01em; text-wrap: balance; }
+.chart { position: absolute; left: 56pt; top: 134pt; width: 540pt; }
+.chart > p { margin-bottom: 14pt; }
+.words { position: absolute; left: 648pt; top: 134pt; width: 256pt; border-left: 4pt solid var(--now); padding: 1pt 0 1pt 18pt; }
+.words p, td, .two p, footer span, .cover aside p { text-wrap: pretty; }
+.words p + p { margin-top: 13pt; }
+.full { position: absolute; left: 56pt; top: 134pt; width: 848pt; }
+footer { position: absolute; left: 56pt; right: 56pt; bottom: 24pt; font-size: 11pt; line-height: 15pt; color: var(--soft); display: flex; gap: 40pt; justify-content: space-between; align-items: flex-end; }
+
+table { width: 100%; border-collapse: collapse; } th, td { text-align: left; vertical-align: top; padding: 13pt 24pt 13pt 0; font-weight: 400; border-top: 1px solid var(--line); }
+thead th { border-top: 0; border-bottom: 1.5px solid var(--ink); padding: 0 24pt 9pt 0; font-weight: 600; } tbody tr:first-child > * { border-top: 0; } tbody th { font-weight: 600; white-space: nowrap; }
+.answer th:first-child { width: 128pt; } .answer td:last-child, .answer th:last-child { width: 270pt; padding-right: 0; }
+.answer i { display: inline-block; width: 12pt; height: 12pt; margin-right: 9pt; vertical-align: -1pt; }
+.todo th:first-child { width: 128pt; } .todo td { width: 240pt; } .todo tbody > tr > * { padding-top: 17pt; padding-bottom: 17pt; }
+.lead { margin-bottom: 24pt; } .answer + p { margin-top: 14pt; }
+.two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48pt; } .two h2 { font-size: 15pt; font-weight: 600; padding-bottom: 8pt; border-bottom: 1.5px solid var(--ink); margin-bottom: 11pt; } .two p + p { margin-top: 13pt; }
+
+.cover h1 { top: 146pt; width: 520pt; font-size: 54pt; line-height: 60pt; letter-spacing: -.015em; }
+.cover .sub { position: absolute; left: 56pt; top: 222pt; width: 470pt; font-size: 28pt; line-height: 36pt; color: var(--soft); }
+.cover .by { position: absolute; left: 56pt; bottom: 54pt; }
+.cover aside { position: absolute; left: 620pt; top: 0; width: 340pt; height: 540pt; background: var(--panel); padding: 156pt 48pt 0 44pt; }
+.cover aside div { border-left: 4pt solid var(--now); padding: 1pt 0 1pt 16pt; } .cover aside div + div { margin-top: 20pt; } .cover aside p + p { color: var(--soft); }

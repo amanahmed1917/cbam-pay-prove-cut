@@ -1,0 +1,20 @@
+{
+ "cuts": {
+  "average": 2.46,
+  "route": "blast_furnace",
+  "usd_per_eur": 1.0695,
+  "efficiency": {
+   "share": 0.07,
+   "cost_change_percent": -5.0
+  },
+  "capture": {
+   "share": 0.59,
+   "base_usd": 64,
+   "best_usd": 26
+  }
+ },
+ "eu_example": {
+  "tonnes": 10000,
+  "certificates": 3690
+ }
+}

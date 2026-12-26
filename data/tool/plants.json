@@ -1,0 +1,183 @@
+[
+ {
+  "id": "1",
+  "name": "AM/NS Hazira",
+  "products": [
+   "7208",
+   "7209",
+   "7210"
+  ],
+  "route": {
+   "direct_reduced_iron": 0.65,
+   "blast_furnace": 0.35
+  },
+  "figure": 2.2701,
+  "output": 7683382.0,
+  "opens_on": "7208",
+  "plate_only": false
+ },
+ {
+  "id": "2",
+  "name": "RINL Visakhapatnam",
+  "products": [
+   "7207",
+   "7213",
+   "7214"
+  ],
+  "route": "blast_furnace",
+  "figure": 2.9781,
+  "output": 4411374.0,
+  "opens_on": "7207",
+  "plate_only": false
+ },
+ {
+  "id": "3",
+  "name": "SAIL Rourkela",
+  "products": [
+   "7208",
+   "7209"
+  ],
+  "route": "blast_furnace",
+  "figure": 2.9509,
+  "output": 4161241.0,
+  "opens_on": "7208",
+  "plate_only": false
+ },
+ {
+  "id": "4",
+  "name": "SAIL Bokaro",
+  "products": [
+   "7208",
+   "7209",
+   "7210"
+  ],
+  "route": "blast_furnace",
+  "figure": 3.2056,
+  "output": 4309143.0,
+  "opens_on": "7208",
+  "plate_only": false
+ },
+ {
+  "id": "5",
+  "name": "SAIL Bhilai",
+  "products": [
+   "7207",
+   "7208",
+   "7213",
+   "7214"
+  ],
+  "route": "blast_furnace",
+  "figure": 3.1487,
+  "output": 5675148.0,
+  "opens_on": "7208",
+  "plate_only": true
+ },
+ {
+  "id": "6",
+  "name": "Tata Steel Jamshedpur",
+  "products": [
+   "7208",
+   "7209",
+   "7213"
+  ],
+  "route": "blast_furnace",
+  "figure": 2.363,
+  "output": 10703390.0,
+  "opens_on": "7208",
+  "plate_only": false
+ },
+ {
+  "id": "7",
+  "name": "SAIL Durgapur",
+  "products": [
+   "7207",
+   "7214"
+  ],
+  "route": "blast_furnace",
+  "figure": 3.1452,
+  "output": 2304920.0,
+  "opens_on": "7207",
+  "plate_only": false
+ },
+ {
+  "id": "8",
+  "name": "JSW Vijayanagar",
+  "products": [
+   "7208",
+   "7209",
+   "7210",
+   "7213",
+   "7214"
+  ],
+  "route": {
+   "blast_furnace": 0.9,
+   "direct_reduced_iron": 0.1
+  },
+  "figure": 2.6178,
+  "output": 11739649.0,
+  "opens_on": "7208",
+  "plate_only": false
+ },
+ {
+  "id": "10",
+  "name": "SAIL IISCO Burnpur",
+  "products": [
+   "7207",
+   "7213",
+   "7214"
+  ],
+  "route": "blast_furnace",
+  "figure": 3.2,
+  "output": 2528925.0,
+  "opens_on": "7207",
+  "plate_only": false
+ },
+ {
+  "id": "11",
+  "name": "JSW Dolvi",
+  "products": [
+   "7208",
+   "7214"
+  ],
+  "route": {
+   "blast_furnace": 0.84,
+   "direct_reduced_iron": 0.16
+  },
+  "figure": 2.7222,
+  "output": 8904781.0,
+  "opens_on": "7208",
+  "plate_only": false
+ },
+ {
+  "id": "12",
+  "name": "JSW Sambalpur",
+  "products": [
+   "7207",
+   "7208",
+   "7209",
+   "7210",
+   "7214"
+  ],
+  "route": {
+   "blast_furnace": 0.54,
+   "direct_reduced_iron": 0.46
+  },
+  "figure": 3.6421,
+  "output": 3179861.0,
+  "opens_on": "7208",
+  "plate_only": false
+ },
+ {
+  "id": "16",
+  "name": "Tata Steel Kalinganagar",
+  "products": [
+   "7208",
+   "7210"
+  ],
+  "route": "blast_furnace",
+  "figure": 2.4891,
+  "output": 3464728.0,
+  "opens_on": "7208",
+  "plate_only": false
+ }
+]

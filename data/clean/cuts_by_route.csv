@@ -1,0 +1,16 @@
+cut,year,tonnes_co2_per_t,eur_per_t_co2,charge_drop_low,charge_drop_high,export_share_needed_at_each_end,status
+Blast furnace: energy efficiency,2026,0.152,0.0,12.47,12.47,none needed,in force
+Blast furnace: energy efficiency,2030,0.152,0.0,12.47,12.47,none needed,provisional
+Blast furnace: energy efficiency,2034,0.152,0.0,12.47,12.47,none needed,provisional
+"Blast furnace: carbon capture, base cost",2026,1.277,59.84,68.25,105.14,73% / no share is enough,in force
+"Blast furnace: carbon capture, base cost",2030,1.277,59.84,105.14,105.14,73% / 73%,provisional
+"Blast furnace: carbon capture, base cost",2034,1.277,59.84,105.14,105.14,73% / 73%,provisional
+"Blast furnace: carbon capture, best cost",2026,1.277,24.31,68.25,105.14,30% / 45%,in force
+"Blast furnace: carbon capture, best cost",2030,1.277,24.31,105.14,105.14,30% / 30%,provisional
+"Blast furnace: carbon capture, best cost",2034,1.277,24.31,105.14,105.14,30% / 30%,provisional
+Coal reduced iron with arc furnace: energy efficiency,2026,0.133,0.0,10.91,10.91,none needed,in force
+Coal reduced iron with arc furnace: energy efficiency,2030,0.133,0.0,10.91,10.91,none needed,provisional
+Coal reduced iron with arc furnace: energy efficiency,2034,0.133,0.0,10.91,10.91,none needed,provisional
+Blast furnace to gas reduced iron with arc furnace,2026,0.484,not known,-11.97,-8.11,cost not known,in force
+Blast furnace to gas reduced iron with arc furnace,2030,0.484,not known,12.48,14.51,cost not known,provisional
+Blast furnace to gas reduced iron with arc furnace,2034,0.484,not known,39.84,39.84,cost not known,provisional

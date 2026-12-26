@@ -1,0 +1,223 @@
+serial,plant,product,year,fee_eur,tonnes_to_be_sure,tonnes_at_best,at_1000_t,at_10000_t,status
+1,AM/NS Hazira,7208,2026,50000,349,278,prove,prove,in force
+1,AM/NS Hazira,7208,2026,150000,1048,834,too_close,prove,in force
+1,AM/NS Hazira,7208,2027,50000,278,231,prove,prove,provisional
+1,AM/NS Hazira,7208,2027,150000,835,694,prove,prove,provisional
+1,AM/NS Hazira,7208,2030,50000,211,185,prove,prove,provisional
+1,AM/NS Hazira,7208,2030,150000,633,554,prove,prove,provisional
+1,AM/NS Hazira,7209,2026,50000,358,283,prove,prove,in force
+1,AM/NS Hazira,7209,2026,150000,1074,848,too_close,prove,in force
+1,AM/NS Hazira,7209,2027,50000,284,234,prove,prove,provisional
+1,AM/NS Hazira,7209,2027,150000,851,703,prove,prove,provisional
+1,AM/NS Hazira,7209,2030,50000,213,186,prove,prove,provisional
+1,AM/NS Hazira,7209,2030,150000,638,557,prove,prove,provisional
+1,AM/NS Hazira,7210,2026,50000,358,283,prove,prove,in force
+1,AM/NS Hazira,7210,2026,150000,1073,848,too_close,prove,in force
+1,AM/NS Hazira,7210,2027,50000,284,234,prove,prove,provisional
+1,AM/NS Hazira,7210,2027,150000,851,703,prove,prove,provisional
+1,AM/NS Hazira,7210,2030,50000,212,186,prove,prove,provisional
+1,AM/NS Hazira,7210,2030,150000,637,557,prove,prove,provisional
+2,RINL Visakhapatnam,7207,2026,50000,436,293,prove,prove,in force
+2,RINL Visakhapatnam,7207,2026,150000,1309,878,too_close,prove,in force
+2,RINL Visakhapatnam,7207,2027,50000,333,243,prove,prove,provisional
+2,RINL Visakhapatnam,7207,2027,150000,999,728,prove,prove,provisional
+2,RINL Visakhapatnam,7207,2030,50000,259,207,prove,prove,provisional
+2,RINL Visakhapatnam,7207,2030,150000,778,622,prove,prove,provisional
+2,RINL Visakhapatnam,7213,2026,50000,412,293,prove,prove,in force
+2,RINL Visakhapatnam,7213,2026,150000,1235,878,too_close,prove,in force
+2,RINL Visakhapatnam,7213,2027,50000,319,243,prove,prove,provisional
+2,RINL Visakhapatnam,7213,2027,150000,956,728,prove,prove,provisional
+2,RINL Visakhapatnam,7213,2030,50000,255,207,prove,prove,provisional
+2,RINL Visakhapatnam,7213,2030,150000,764,622,prove,prove,provisional
+2,RINL Visakhapatnam,7214,2026,50000,412,293,prove,prove,in force
+2,RINL Visakhapatnam,7214,2026,150000,1235,878,too_close,prove,in force
+2,RINL Visakhapatnam,7214,2027,50000,319,243,prove,prove,provisional
+2,RINL Visakhapatnam,7214,2027,150000,956,728,prove,prove,provisional
+2,RINL Visakhapatnam,7214,2030,50000,255,207,prove,prove,provisional
+2,RINL Visakhapatnam,7214,2030,150000,764,622,prove,prove,provisional
+3,SAIL Rourkela,7208,2026,50000,401,288,prove,prove,in force
+3,SAIL Rourkela,7208,2026,150000,1203,863,too_close,prove,in force
+3,SAIL Rourkela,7208,2027,50000,312,239,prove,prove,provisional
+3,SAIL Rourkela,7208,2027,150000,936,718,prove,prove,provisional
+3,SAIL Rourkela,7208,2030,50000,250,205,prove,prove,provisional
+3,SAIL Rourkela,7208,2030,150000,751,614,prove,prove,provisional
+3,SAIL Rourkela,7209,2026,50000,415,288,prove,prove,in force
+3,SAIL Rourkela,7209,2026,150000,1245,863,too_close,prove,in force
+3,SAIL Rourkela,7209,2027,50000,320,239,prove,prove,provisional
+3,SAIL Rourkela,7209,2027,150000,961,718,prove,prove,provisional
+3,SAIL Rourkela,7209,2030,50000,253,205,prove,prove,provisional
+3,SAIL Rourkela,7209,2030,150000,759,614,prove,prove,provisional
+4,SAIL Bokaro,7208,2026,50000,486,322,prove,prove,in force
+4,SAIL Bokaro,7208,2026,150000,1458,966,too_close,prove,in force
+4,SAIL Bokaro,7208,2027,50000,361,262,prove,prove,provisional
+4,SAIL Bokaro,7208,2027,150000,1084,787,too_close,prove,provisional
+4,SAIL Bokaro,7208,2030,50000,281,221,prove,prove,provisional
+4,SAIL Bokaro,7208,2030,150000,843,664,prove,prove,provisional
+4,SAIL Bokaro,7209,2026,50000,507,322,prove,prove,in force
+4,SAIL Bokaro,7209,2026,150000,1521,966,too_close,prove,in force
+4,SAIL Bokaro,7209,2027,50000,373,262,prove,prove,provisional
+4,SAIL Bokaro,7209,2027,150000,1118,787,too_close,prove,provisional
+4,SAIL Bokaro,7209,2030,50000,285,221,prove,prove,provisional
+4,SAIL Bokaro,7209,2030,150000,854,664,prove,prove,provisional
+4,SAIL Bokaro,7210,2026,50000,507,322,prove,prove,in force
+4,SAIL Bokaro,7210,2026,150000,1521,966,too_close,prove,in force
+4,SAIL Bokaro,7210,2027,50000,373,262,prove,prove,provisional
+4,SAIL Bokaro,7210,2027,150000,1118,787,too_close,prove,provisional
+4,SAIL Bokaro,7210,2030,50000,285,221,prove,prove,provisional
+4,SAIL Bokaro,7210,2030,150000,854,664,prove,prove,provisional
+5,SAIL Bhilai,7207,2026,50000,500,315,prove,prove,in force
+5,SAIL Bhilai,7207,2026,150000,1501,946,too_close,prove,in force
+5,SAIL Bhilai,7207,2027,50000,369,258,prove,prove,provisional
+5,SAIL Bhilai,7207,2027,150000,1107,774,too_close,prove,provisional
+5,SAIL Bhilai,7207,2030,50000,281,218,prove,prove,provisional
+5,SAIL Bhilai,7207,2030,150000,842,655,prove,prove,provisional
+5,SAIL Bhilai,7208,2026,50000,464,314,prove,prove,in force
+5,SAIL Bhilai,7208,2026,150000,1392,941,too_close,prove,in force
+5,SAIL Bhilai,7208,2027,50000,349,257,prove,prove,provisional
+5,SAIL Bhilai,7208,2027,150000,1047,770,too_close,prove,provisional
+5,SAIL Bhilai,7208,2030,50000,273,217,prove,prove,provisional
+5,SAIL Bhilai,7208,2030,150000,820,652,prove,prove,provisional
+5,SAIL Bhilai,7213,2026,50000,468,315,prove,prove,in force
+5,SAIL Bhilai,7213,2026,150000,1404,946,too_close,prove,in force
+5,SAIL Bhilai,7213,2027,50000,352,258,prove,prove,provisional
+5,SAIL Bhilai,7213,2027,150000,1055,774,too_close,prove,provisional
+5,SAIL Bhilai,7213,2030,50000,275,218,prove,prove,provisional
+5,SAIL Bhilai,7213,2030,150000,825,655,prove,prove,provisional
+5,SAIL Bhilai,7214,2026,50000,468,315,prove,prove,in force
+5,SAIL Bhilai,7214,2026,150000,1404,946,too_close,prove,in force
+5,SAIL Bhilai,7214,2027,50000,352,258,prove,prove,provisional
+5,SAIL Bhilai,7214,2027,150000,1055,774,too_close,prove,provisional
+5,SAIL Bhilai,7214,2030,50000,275,218,prove,prove,provisional
+5,SAIL Bhilai,7214,2030,150000,825,655,prove,prove,provisional
+6,Tata Steel Jamshedpur,7208,2026,50000,286,231,prove,prove,in force
+6,Tata Steel Jamshedpur,7208,2026,150000,857,693,prove,prove,in force
+6,Tata Steel Jamshedpur,7208,2027,50000,237,199,prove,prove,provisional
+6,Tata Steel Jamshedpur,7208,2027,150000,712,596,prove,prove,provisional
+6,Tata Steel Jamshedpur,7208,2030,50000,200,174,prove,prove,provisional
+6,Tata Steel Jamshedpur,7208,2030,150000,599,523,prove,prove,provisional
+6,Tata Steel Jamshedpur,7209,2026,50000,293,231,prove,prove,in force
+6,Tata Steel Jamshedpur,7209,2026,150000,878,693,prove,prove,in force
+6,Tata Steel Jamshedpur,7209,2027,50000,242,199,prove,prove,provisional
+6,Tata Steel Jamshedpur,7209,2027,150000,727,596,prove,prove,provisional
+6,Tata Steel Jamshedpur,7209,2030,50000,202,174,prove,prove,provisional
+6,Tata Steel Jamshedpur,7209,2030,150000,605,523,prove,prove,provisional
+6,Tata Steel Jamshedpur,7213,2026,50000,287,232,prove,prove,in force
+6,Tata Steel Jamshedpur,7213,2026,150000,861,696,prove,prove,in force
+6,Tata Steel Jamshedpur,7213,2027,50000,239,199,prove,prove,provisional
+6,Tata Steel Jamshedpur,7213,2027,150000,716,598,prove,prove,provisional
+6,Tata Steel Jamshedpur,7213,2030,50000,201,175,prove,prove,provisional
+6,Tata Steel Jamshedpur,7213,2030,150000,602,525,prove,prove,provisional
+7,SAIL Durgapur,7207,2026,50000,499,315,prove,prove,in force
+7,SAIL Durgapur,7207,2026,150000,1497,945,too_close,prove,in force
+7,SAIL Durgapur,7207,2027,50000,368,258,prove,prove,provisional
+7,SAIL Durgapur,7207,2027,150000,1105,773,too_close,prove,provisional
+7,SAIL Durgapur,7207,2030,50000,280,218,prove,prove,provisional
+7,SAIL Durgapur,7207,2030,150000,841,655,prove,prove,provisional
+7,SAIL Durgapur,7214,2026,50000,467,315,prove,prove,in force
+7,SAIL Durgapur,7214,2026,150000,1400,945,too_close,prove,in force
+7,SAIL Durgapur,7214,2027,50000,351,258,prove,prove,provisional
+7,SAIL Durgapur,7214,2027,150000,1052,773,too_close,prove,provisional
+7,SAIL Durgapur,7214,2030,50000,275,218,prove,prove,provisional
+7,SAIL Durgapur,7214,2030,150000,824,655,prove,prove,provisional
+8,JSW Vijayanagar,7208,2026,50000,340,261,prove,prove,in force
+8,JSW Vijayanagar,7208,2026,150000,1020,784,too_close,prove,in force
+8,JSW Vijayanagar,7208,2027,50000,274,221,prove,prove,provisional
+8,JSW Vijayanagar,7208,2027,150000,821,662,prove,prove,provisional
+8,JSW Vijayanagar,7208,2030,50000,222,189,prove,prove,provisional
+8,JSW Vijayanagar,7208,2030,150000,666,566,prove,prove,provisional
+8,JSW Vijayanagar,7209,2026,50000,350,262,prove,prove,in force
+8,JSW Vijayanagar,7209,2026,150000,1049,786,too_close,prove,in force
+8,JSW Vijayanagar,7209,2027,50000,280,221,prove,prove,provisional
+8,JSW Vijayanagar,7209,2027,150000,839,663,prove,prove,provisional
+8,JSW Vijayanagar,7209,2030,50000,224,189,prove,prove,provisional
+8,JSW Vijayanagar,7209,2030,150000,673,567,prove,prove,provisional
+8,JSW Vijayanagar,7210,2026,50000,350,262,prove,prove,in force
+8,JSW Vijayanagar,7210,2026,150000,1049,786,too_close,prove,in force
+8,JSW Vijayanagar,7210,2027,50000,280,221,prove,prove,provisional
+8,JSW Vijayanagar,7210,2027,150000,839,663,prove,prove,provisional
+8,JSW Vijayanagar,7210,2030,50000,224,189,prove,prove,provisional
+8,JSW Vijayanagar,7210,2030,150000,673,567,prove,prove,provisional
+8,JSW Vijayanagar,7213,2026,50000,342,263,prove,prove,in force
+8,JSW Vijayanagar,7213,2026,150000,1026,788,too_close,prove,in force
+8,JSW Vijayanagar,7213,2027,50000,275,222,prove,prove,provisional
+8,JSW Vijayanagar,7213,2027,150000,825,665,prove,prove,provisional
+8,JSW Vijayanagar,7213,2030,50000,223,190,prove,prove,provisional
+8,JSW Vijayanagar,7213,2030,150000,670,569,prove,prove,provisional
+8,JSW Vijayanagar,7214,2026,50000,342,263,prove,prove,in force
+8,JSW Vijayanagar,7214,2026,150000,1026,788,too_close,prove,in force
+8,JSW Vijayanagar,7214,2027,50000,275,222,prove,prove,provisional
+8,JSW Vijayanagar,7214,2027,150000,825,665,prove,prove,provisional
+8,JSW Vijayanagar,7214,2030,50000,223,190,prove,prove,provisional
+8,JSW Vijayanagar,7214,2030,150000,670,569,prove,prove,provisional
+10,SAIL IISCO Burnpur,7207,2026,50000,523,323,prove,prove,in force
+10,SAIL IISCO Burnpur,7207,2026,150000,1570,969,too_close,prove,in force
+10,SAIL IISCO Burnpur,7207,2027,50000,381,263,prove,prove,provisional
+10,SAIL IISCO Burnpur,7207,2027,150000,1144,789,too_close,prove,provisional
+10,SAIL IISCO Burnpur,7207,2030,50000,288,222,prove,prove,provisional
+10,SAIL IISCO Burnpur,7207,2030,150000,863,666,prove,prove,provisional
+10,SAIL IISCO Burnpur,7213,2026,50000,488,323,prove,prove,in force
+10,SAIL IISCO Burnpur,7213,2026,150000,1464,969,too_close,prove,in force
+10,SAIL IISCO Burnpur,7213,2027,50000,363,263,prove,prove,provisional
+10,SAIL IISCO Burnpur,7213,2027,150000,1088,789,too_close,prove,provisional
+10,SAIL IISCO Burnpur,7213,2030,50000,282,222,prove,prove,provisional
+10,SAIL IISCO Burnpur,7213,2030,150000,846,666,prove,prove,provisional
+10,SAIL IISCO Burnpur,7214,2026,50000,488,323,prove,prove,in force
+10,SAIL IISCO Burnpur,7214,2026,150000,1464,969,too_close,prove,in force
+10,SAIL IISCO Burnpur,7214,2027,50000,363,263,prove,prove,provisional
+10,SAIL IISCO Burnpur,7214,2027,150000,1088,789,too_close,prove,provisional
+10,SAIL IISCO Burnpur,7214,2030,50000,282,222,prove,prove,provisional
+10,SAIL IISCO Burnpur,7214,2030,150000,846,666,prove,prove,provisional
+11,JSW Dolvi,7208,2026,50000,372,278,prove,prove,in force
+11,JSW Dolvi,7208,2026,150000,1115,835,too_close,prove,in force
+11,JSW Dolvi,7208,2027,50000,294,232,prove,prove,provisional
+11,JSW Dolvi,7208,2027,150000,881,697,prove,prove,provisional
+11,JSW Dolvi,7208,2030,50000,233,196,prove,prove,provisional
+11,JSW Dolvi,7208,2030,150000,700,588,prove,prove,provisional
+11,JSW Dolvi,7214,2026,50000,374,280,prove,prove,in force
+11,JSW Dolvi,7214,2026,150000,1123,839,too_close,prove,in force
+11,JSW Dolvi,7214,2027,50000,295,233,prove,prove,provisional
+11,JSW Dolvi,7214,2027,150000,886,700,prove,prove,provisional
+11,JSW Dolvi,7214,2030,50000,235,197,prove,prove,provisional
+11,JSW Dolvi,7214,2030,150000,704,590,prove,prove,provisional
+12,JSW Sambalpur,7207,2026,50000,1539,556,too_close,prove,in force
+12,JSW Sambalpur,7207,2026,150000,4617,1667,pay,prove,in force
+12,JSW Sambalpur,7207,2027,50000,728,397,prove,prove,provisional
+12,JSW Sambalpur,7207,2027,150000,2183,1191,pay,prove,provisional
+12,JSW Sambalpur,7207,2030,50000,408,284,prove,prove,provisional
+12,JSW Sambalpur,7207,2030,150000,1224,853,too_close,prove,provisional
+12,JSW Sambalpur,7208,2026,50000,1347,537,too_close,prove,in force
+12,JSW Sambalpur,7208,2026,150000,4040,1612,pay,prove,in force
+12,JSW Sambalpur,7208,2027,50000,682,387,prove,prove,provisional
+12,JSW Sambalpur,7208,2027,150000,2045,1162,pay,prove,provisional
+12,JSW Sambalpur,7208,2030,50000,398,281,prove,prove,provisional
+12,JSW Sambalpur,7208,2030,150000,1194,843,too_close,prove,provisional
+12,JSW Sambalpur,7209,2026,50000,1492,549,too_close,prove,in force
+12,JSW Sambalpur,7209,2026,150000,4477,1647,pay,prove,in force
+12,JSW Sambalpur,7209,2027,50000,716,393,prove,prove,provisional
+12,JSW Sambalpur,7209,2027,150000,2149,1180,pay,prove,provisional
+12,JSW Sambalpur,7209,2030,50000,404,283,prove,prove,provisional
+12,JSW Sambalpur,7209,2030,150000,1213,848,too_close,prove,provisional
+12,JSW Sambalpur,7210,2026,50000,1491,549,too_close,prove,in force
+12,JSW Sambalpur,7210,2026,150000,4472,1647,pay,prove,in force
+12,JSW Sambalpur,7210,2027,50000,716,393,prove,prove,provisional
+12,JSW Sambalpur,7210,2027,150000,2148,1180,pay,prove,provisional
+12,JSW Sambalpur,7210,2030,50000,404,283,prove,prove,provisional
+12,JSW Sambalpur,7210,2030,150000,1213,848,too_close,prove,provisional
+12,JSW Sambalpur,7214,2026,50000,1380,543,too_close,prove,in force
+12,JSW Sambalpur,7214,2026,150000,4141,1628,pay,prove,in force
+12,JSW Sambalpur,7214,2027,50000,691,390,prove,prove,provisional
+12,JSW Sambalpur,7214,2027,150000,2073,1171,pay,prove,provisional
+12,JSW Sambalpur,7214,2030,50000,402,283,prove,prove,provisional
+12,JSW Sambalpur,7214,2030,150000,1205,848,too_close,prove,provisional
+16,Tata Steel Kalinganagar,7208,2026,50000,304,241,prove,prove,in force
+16,Tata Steel Kalinganagar,7208,2026,150000,913,724,prove,prove,in force
+16,Tata Steel Kalinganagar,7208,2027,50000,250,206,prove,prove,provisional
+16,Tata Steel Kalinganagar,7208,2027,150000,751,619,prove,prove,provisional
+16,Tata Steel Kalinganagar,7208,2030,50000,209,180,prove,prove,provisional
+16,Tata Steel Kalinganagar,7208,2030,150000,627,540,prove,prove,provisional
+16,Tata Steel Kalinganagar,7210,2026,50000,312,241,prove,prove,in force
+16,Tata Steel Kalinganagar,7210,2026,150000,937,724,prove,prove,in force
+16,Tata Steel Kalinganagar,7210,2027,50000,256,206,prove,prove,provisional
+16,Tata Steel Kalinganagar,7210,2027,150000,767,619,prove,prove,provisional
+16,Tata Steel Kalinganagar,7210,2030,50000,211,180,prove,prove,provisional
+16,Tata Steel Kalinganagar,7210,2030,150000,632,540,prove,prove,provisional

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The data: pay, prove or cut</title>
+<meta name="description" content="Every file behind the tool, the story and the report: EU rules, plant figures, trade, quotas and results, with links, dates and checks.">
+<meta property="og:title" content="The data behind Pay, prove or cut">
+<meta property="og:description" content="Every file, its source and how it was checked.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amanahmed1917.github.io/cbam-pay-prove-cut/data.html">
+<meta property="og:image" content="https://amanahmed1917.github.io/cbam-pay-prove-cut/cover.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>/*STYLE*/</style>
+</head>
+<body data-screen="data">
+<div class="page">
+<header class="top">
+  <a class="site" href="index.html">Pay, prove or cut</a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Site"><a href="index.html#tool">Tool</a><a href="index.html#pay">Story</a><a class="on" aria-current="page" href="data.html">Data</a><a href="report.pdf">Report</a></nav>
+</header>
+<main id="data-page">
+  <h1 class="big-title">The data</h1>
+  <p class="sub">The main tables behind this site and the report.</p>
+  <div class="data-grid">
+    <table class="files cards"><thead><tr><th>File</th><th>What is in it</th><th>Get it</th></tr></thead><tbody><!--FILES--></tbody></table>
+    <div class="checked"><h2>How it was checked</h2>
+      <div><b><!--CERTIFICATES--></b>certificates for <!--TONNES--> tonnes of rails. The EU's own example gives the same.</div>
+      <div><b>2</b>official copies of the EU's default values and benchmarks were compared. They agree.</div>
+      <div><b>2</b>versions of the calculation, in Python and in JavaScript, give the same results.</div>
+    </div>
+  </div>
+  <div class="prose">
+    <h2>The twelve plants</h2>
+    <p>India's figure is in tonnes of CO2 for each tonne of crude steel, 2023-24. It is a stand-in, from a list that was still a draft in December 2026. The likely EU figure is India's figure times <!--RANGE-->.</p>
+    <table class="files cards" style="margin-top:14px"><thead><tr><th>Plant</th><th>How it makes steel</th><th class="num">India's figure</th><th class="num">Likely EU figure</th></tr></thead><tbody><!--PLANTS--></tbody></table>
+    <h2>Why one plant can have three figures</h2>
+    <p>AM/NS Hazira, in tonnes of CO2 for each tonne of steel. The three figures cover different years, different steel and different emissions, so they can differ without any of them being wrong. The EU charges on the figure a verifier has checked.</p>
+    <!--HAZIRA-->
+    <h2>Main sources</h2>
+    <table class="files"><thead><tr><th>Source</th><th>Version or date</th></tr></thead><tbody><!--SOURCES--></tbody></table>
+    <p class="note">All <!--COUNT--> sources, with links, dates and checksums, are in SOURCES.md above. The documents themselves are linked, not included. Independent work by Aman Ahmed from public sources, with no company involved. Made in December 2026. An estimate, not a filing.</p>
+  </div>
+</main>
+</div>
+<script>
+const menu = document.getElementById("menu"), nav = document.getElementById("nav");
+menu.addEventListener("click", () => { const open = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", open); menu.textContent = open ? "Close" : "Menu"; });
+</script>
+</body>
+</html>

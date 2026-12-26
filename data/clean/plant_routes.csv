@@ -1,0 +1,13 @@
+serial,plant,products,route,shares_known,evidence
+1,AM/NS Hazira,7208 7209 7210,"{""direct_reduced_iron"": 0.65, ""blast_furnace"": 0.35}",yes,"Company report 2025-26: 65% of steelmaking capacity comes from direct reduced iron. The rest is blast furnace and Corex metal, counted here as blast furnace"
+2,RINL Visakhapatnam,7207 7213 7214,"""blast_furnace""",yes,"Ministry of Steel annual report 2025-26, Annexure V: all RINL steel is oxygen route"
+3,SAIL Rourkela,7208 7209,"""blast_furnace""",yes,SAIL's five integrated plants made 18.907 Mt in 2024-25 (annual report). SAIL's oxygen route total is 18.912 Mt (Annexure V)
+4,SAIL Bokaro,7208 7209 7210,"""blast_furnace""",yes,Same check as Rourkela
+5,SAIL Bhilai,7207 7208 7213 7214,"""blast_furnace""",yes,Same check as Rourkela. CN 7208 is plate only
+6,Tata Steel Jamshedpur,7208 7209 7213,"""blast_furnace""",yes,Tata Steel integrated report 2025-26: blast furnaces and LD converters. No arc furnace is mentioned at this site
+7,SAIL Durgapur,7207 7214,"""blast_furnace""",yes,Same check as Rourkela
+8,JSW Vijayanagar,7208 7209 7210 7213 7214,"{""blast_furnace"": 0.9, ""direct_reduced_iron"": 0.1}",capacity only,2017 environment filing: 10.67 Mt blast furnace and Corex iron. Ministry of Steel 2024: 1.2 Mt direct reduced iron
+10,SAIL IISCO Burnpur,7207 7213 7214,"""blast_furnace""",yes,Same check as Rourkela
+11,JSW Dolvi,7208 7214,"{""blast_furnace"": 0.84, ""direct_reduced_iron"": 0.16}",capacity only,"Ministry of Steel 2024: 1.6 Mt direct reduced iron, against 10 Mt of steel capacity (JSW 2024-25)"
+12,JSW Sambalpur,7207 7208 7209 7210 7214,"{""blast_furnace"": 0.54, ""direct_reduced_iron"": 0.46}",yes,"Environment statement 2021-22, page 5: 0.626 t hot metal and 0.539 t sponge iron per tonne of steel"
+16,Tata Steel Kalinganagar,7208 7210,"""blast_furnace""",yes,Tata Steel integrated report 2025-26: blast furnace and basic oxygen furnace

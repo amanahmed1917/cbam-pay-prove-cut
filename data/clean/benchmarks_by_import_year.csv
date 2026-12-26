@@ -1,0 +1,163 @@
+import_year,act,product,steel_route,own_step,full_chain,status
+2026,2025/2620,7207,blast_furnace,0.188,1.364,in force
+2026,2025/2620,7207,direct_reduced_iron,0.065,0.475,in force
+2026,2025/2620,7207,scrap,0.065,0.066,in force
+2026,2025/2620,7208,blast_furnace,0.044,1.37,in force
+2026,2025/2620,7208,direct_reduced_iron,0.044,0.481,in force
+2026,2025/2620,7208,scrap,0.044,0.072,in force
+2026,2025/2620,7209,blast_furnace,0.079,1.458,in force
+2026,2025/2620,7209,direct_reduced_iron,0.079,0.533,in force
+2026,2025/2620,7209,scrap,0.079,0.108,in force
+2026,2025/2620,7210,blast_furnace,0.112,1.491,in force
+2026,2025/2620,7210,direct_reduced_iron,0.112,0.567,in force
+2026,2025/2620,7210,scrap,0.112,0.141,in force
+2026,2025/2620,7213,blast_furnace,0.038,1.364,in force
+2026,2025/2620,7213,direct_reduced_iron,0.038,0.475,in force
+2026,2025/2620,7213,scrap,0.038,0.066,in force
+2026,2025/2620,7214,blast_furnace,0.038,1.364,in force
+2026,2025/2620,7214,direct_reduced_iron,0.038,0.475,in force
+2026,2025/2620,7214,scrap,0.038,0.066,in force
+2027,2025/2620,7207,blast_furnace,0.188,1.364,provisional
+2027,2025/2620,7207,direct_reduced_iron,0.065,0.475,provisional
+2027,2025/2620,7207,scrap,0.065,0.066,provisional
+2027,2025/2620,7208,blast_furnace,0.044,1.37,provisional
+2027,2025/2620,7208,direct_reduced_iron,0.044,0.481,provisional
+2027,2025/2620,7208,scrap,0.044,0.072,provisional
+2027,2025/2620,7209,blast_furnace,0.079,1.458,provisional
+2027,2025/2620,7209,direct_reduced_iron,0.079,0.533,provisional
+2027,2025/2620,7209,scrap,0.079,0.108,provisional
+2027,2025/2620,7210,blast_furnace,0.112,1.491,provisional
+2027,2025/2620,7210,direct_reduced_iron,0.112,0.567,provisional
+2027,2025/2620,7210,scrap,0.112,0.141,provisional
+2027,2025/2620,7213,blast_furnace,0.038,1.364,provisional
+2027,2025/2620,7213,direct_reduced_iron,0.038,0.475,provisional
+2027,2025/2620,7213,scrap,0.038,0.066,provisional
+2027,2025/2620,7214,blast_furnace,0.038,1.364,provisional
+2027,2025/2620,7214,direct_reduced_iron,0.038,0.475,provisional
+2027,2025/2620,7214,scrap,0.038,0.066,provisional
+2028,2025/2620,7207,blast_furnace,0.188,1.364,provisional
+2028,2025/2620,7207,direct_reduced_iron,0.065,0.475,provisional
+2028,2025/2620,7207,scrap,0.065,0.066,provisional
+2028,2025/2620,7208,blast_furnace,0.044,1.37,provisional
+2028,2025/2620,7208,direct_reduced_iron,0.044,0.481,provisional
+2028,2025/2620,7208,scrap,0.044,0.072,provisional
+2028,2025/2620,7209,blast_furnace,0.079,1.458,provisional
+2028,2025/2620,7209,direct_reduced_iron,0.079,0.533,provisional
+2028,2025/2620,7209,scrap,0.079,0.108,provisional
+2028,2025/2620,7210,blast_furnace,0.112,1.491,provisional
+2028,2025/2620,7210,direct_reduced_iron,0.112,0.567,provisional
+2028,2025/2620,7210,scrap,0.112,0.141,provisional
+2028,2025/2620,7213,blast_furnace,0.038,1.364,provisional
+2028,2025/2620,7213,direct_reduced_iron,0.038,0.475,provisional
+2028,2025/2620,7213,scrap,0.038,0.066,provisional
+2028,2025/2620,7214,blast_furnace,0.038,1.364,provisional
+2028,2025/2620,7214,direct_reduced_iron,0.038,0.475,provisional
+2028,2025/2620,7214,scrap,0.038,0.066,provisional
+2029,2025/2620,7207,blast_furnace,0.188,1.364,provisional
+2029,2025/2620,7207,direct_reduced_iron,0.065,0.475,provisional
+2029,2025/2620,7207,scrap,0.065,0.066,provisional
+2029,2025/2620,7208,blast_furnace,0.044,1.37,provisional
+2029,2025/2620,7208,direct_reduced_iron,0.044,0.481,provisional
+2029,2025/2620,7208,scrap,0.044,0.072,provisional
+2029,2025/2620,7209,blast_furnace,0.079,1.458,provisional
+2029,2025/2620,7209,direct_reduced_iron,0.079,0.533,provisional
+2029,2025/2620,7209,scrap,0.079,0.108,provisional
+2029,2025/2620,7210,blast_furnace,0.112,1.491,provisional
+2029,2025/2620,7210,direct_reduced_iron,0.112,0.567,provisional
+2029,2025/2620,7210,scrap,0.112,0.141,provisional
+2029,2025/2620,7213,blast_furnace,0.038,1.364,provisional
+2029,2025/2620,7213,direct_reduced_iron,0.038,0.475,provisional
+2029,2025/2620,7213,scrap,0.038,0.066,provisional
+2029,2025/2620,7214,blast_furnace,0.038,1.364,provisional
+2029,2025/2620,7214,direct_reduced_iron,0.038,0.475,provisional
+2029,2025/2620,7214,scrap,0.038,0.066,provisional
+2030,2025/2620,7207,blast_furnace,0.188,1.364,provisional
+2030,2025/2620,7207,direct_reduced_iron,0.065,0.475,provisional
+2030,2025/2620,7207,scrap,0.065,0.066,provisional
+2030,2025/2620,7208,blast_furnace,0.044,1.37,provisional
+2030,2025/2620,7208,direct_reduced_iron,0.044,0.481,provisional
+2030,2025/2620,7208,scrap,0.044,0.072,provisional
+2030,2025/2620,7209,blast_furnace,0.079,1.458,provisional
+2030,2025/2620,7209,direct_reduced_iron,0.079,0.533,provisional
+2030,2025/2620,7209,scrap,0.079,0.108,provisional
+2030,2025/2620,7210,blast_furnace,0.112,1.491,provisional
+2030,2025/2620,7210,direct_reduced_iron,0.112,0.567,provisional
+2030,2025/2620,7210,scrap,0.112,0.141,provisional
+2030,2025/2620,7213,blast_furnace,0.038,1.364,provisional
+2030,2025/2620,7213,direct_reduced_iron,0.038,0.475,provisional
+2030,2025/2620,7213,scrap,0.038,0.066,provisional
+2030,2025/2620,7214,blast_furnace,0.038,1.364,provisional
+2030,2025/2620,7214,direct_reduced_iron,0.038,0.475,provisional
+2030,2025/2620,7214,scrap,0.038,0.066,provisional
+2031,2025/2620,7207,blast_furnace,0.188,1.364,provisional
+2031,2025/2620,7207,direct_reduced_iron,0.065,0.475,provisional
+2031,2025/2620,7207,scrap,0.065,0.066,provisional
+2031,2025/2620,7208,blast_furnace,0.044,1.37,provisional
+2031,2025/2620,7208,direct_reduced_iron,0.044,0.481,provisional
+2031,2025/2620,7208,scrap,0.044,0.072,provisional
+2031,2025/2620,7209,blast_furnace,0.079,1.458,provisional
+2031,2025/2620,7209,direct_reduced_iron,0.079,0.533,provisional
+2031,2025/2620,7209,scrap,0.079,0.108,provisional
+2031,2025/2620,7210,blast_furnace,0.112,1.491,provisional
+2031,2025/2620,7210,direct_reduced_iron,0.112,0.567,provisional
+2031,2025/2620,7210,scrap,0.112,0.141,provisional
+2031,2025/2620,7213,blast_furnace,0.038,1.364,provisional
+2031,2025/2620,7213,direct_reduced_iron,0.038,0.475,provisional
+2031,2025/2620,7213,scrap,0.038,0.066,provisional
+2031,2025/2620,7214,blast_furnace,0.038,1.364,provisional
+2031,2025/2620,7214,direct_reduced_iron,0.038,0.475,provisional
+2031,2025/2620,7214,scrap,0.038,0.066,provisional
+2032,2025/2620,7207,blast_furnace,0.188,1.364,provisional
+2032,2025/2620,7207,direct_reduced_iron,0.065,0.475,provisional
+2032,2025/2620,7207,scrap,0.065,0.066,provisional
+2032,2025/2620,7208,blast_furnace,0.044,1.37,provisional
+2032,2025/2620,7208,direct_reduced_iron,0.044,0.481,provisional
+2032,2025/2620,7208,scrap,0.044,0.072,provisional
+2032,2025/2620,7209,blast_furnace,0.079,1.458,provisional
+2032,2025/2620,7209,direct_reduced_iron,0.079,0.533,provisional
+2032,2025/2620,7209,scrap,0.079,0.108,provisional
+2032,2025/2620,7210,blast_furnace,0.112,1.491,provisional
+2032,2025/2620,7210,direct_reduced_iron,0.112,0.567,provisional
+2032,2025/2620,7210,scrap,0.112,0.141,provisional
+2032,2025/2620,7213,blast_furnace,0.038,1.364,provisional
+2032,2025/2620,7213,direct_reduced_iron,0.038,0.475,provisional
+2032,2025/2620,7213,scrap,0.038,0.066,provisional
+2032,2025/2620,7214,blast_furnace,0.038,1.364,provisional
+2032,2025/2620,7214,direct_reduced_iron,0.038,0.475,provisional
+2032,2025/2620,7214,scrap,0.038,0.066,provisional
+2033,2025/2620,7207,blast_furnace,0.188,1.364,provisional
+2033,2025/2620,7207,direct_reduced_iron,0.065,0.475,provisional
+2033,2025/2620,7207,scrap,0.065,0.066,provisional
+2033,2025/2620,7208,blast_furnace,0.044,1.37,provisional
+2033,2025/2620,7208,direct_reduced_iron,0.044,0.481,provisional
+2033,2025/2620,7208,scrap,0.044,0.072,provisional
+2033,2025/2620,7209,blast_furnace,0.079,1.458,provisional
+2033,2025/2620,7209,direct_reduced_iron,0.079,0.533,provisional
+2033,2025/2620,7209,scrap,0.079,0.108,provisional
+2033,2025/2620,7210,blast_furnace,0.112,1.491,provisional
+2033,2025/2620,7210,direct_reduced_iron,0.112,0.567,provisional
+2033,2025/2620,7210,scrap,0.112,0.141,provisional
+2033,2025/2620,7213,blast_furnace,0.038,1.364,provisional
+2033,2025/2620,7213,direct_reduced_iron,0.038,0.475,provisional
+2033,2025/2620,7213,scrap,0.038,0.066,provisional
+2033,2025/2620,7214,blast_furnace,0.038,1.364,provisional
+2033,2025/2620,7214,direct_reduced_iron,0.038,0.475,provisional
+2033,2025/2620,7214,scrap,0.038,0.066,provisional
+2034,2025/2620,7207,blast_furnace,0.188,1.364,provisional
+2034,2025/2620,7207,direct_reduced_iron,0.065,0.475,provisional
+2034,2025/2620,7207,scrap,0.065,0.066,provisional
+2034,2025/2620,7208,blast_furnace,0.044,1.37,provisional
+2034,2025/2620,7208,direct_reduced_iron,0.044,0.481,provisional
+2034,2025/2620,7208,scrap,0.044,0.072,provisional
+2034,2025/2620,7209,blast_furnace,0.079,1.458,provisional
+2034,2025/2620,7209,direct_reduced_iron,0.079,0.533,provisional
+2034,2025/2620,7209,scrap,0.079,0.108,provisional
+2034,2025/2620,7210,blast_furnace,0.112,1.491,provisional
+2034,2025/2620,7210,direct_reduced_iron,0.112,0.567,provisional
+2034,2025/2620,7210,scrap,0.112,0.141,provisional
+2034,2025/2620,7213,blast_furnace,0.038,1.364,provisional
+2034,2025/2620,7213,direct_reduced_iron,0.038,0.475,provisional
+2034,2025/2620,7213,scrap,0.038,0.066,provisional
+2034,2025/2620,7214,blast_furnace,0.038,1.364,provisional
+2034,2025/2620,7214,direct_reduced_iron,0.038,0.475,provisional
+2034,2025/2620,7214,scrap,0.038,0.066,provisional
